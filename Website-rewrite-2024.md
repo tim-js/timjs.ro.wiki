@@ -71,7 +71,8 @@ _(with images from revo.js 2023)_
 We address the entire JavaScript ecosystem, including but not limited to: User Interfaces/Frontend, Node.js/Backend, web/mobile/desktop/hardware, standard APIs/ES/DOM, libraries/frameworks etc.
 
 We don't specifically focus on HTML or CSS, but since they are closely related to UI/Frontend development, they are not out-of-scope.
-However, we don't focus on other languages that compile to JavaScript, such as ScalaJS, ClojureScript, Reason, Elm, etc. as it would widen our focus too much. Exceptions are JS supersets/type systems, like TS/Flow/etc.
+
+We don't focus on other languages that compile to JavaScript, such as ScalaJS, ClojureScript, Reason, Elm, etc. as it would widen our focus too much. Exceptions are JS supersets and type checkers like TypeScript or Flow.
 
 ### History
 
