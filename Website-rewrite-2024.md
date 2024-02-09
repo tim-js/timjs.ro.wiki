@@ -12,12 +12,13 @@ TDB
 
 ### Get in touch
 
-Adresa/Date asociatie
-link-uri catre: meetup, youtube, discord, tweeter/X, email
+- Adresa/Date asociatie
+- link-uri catre: meetup, youtube, discord, tweeter/X, email
 
 ### History
 
 WIP (Andrei), aici o sa scriu eu niste texte + imagini/fotografii, bazate pe prezentarea de 10 ani.
+
 Ar trebui sa includa cum a inceput treaba, cum a evoluat in timp
 
 ### About
