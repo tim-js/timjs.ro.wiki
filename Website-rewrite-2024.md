@@ -35,9 +35,11 @@ Here's how you can get in touch or follow our activity:
 
 tim.js is also a registered NGO
 
+```
 **Asociația TIM.JS**
 Str. Evliya Celebi, nr. 2, Timișoara 300226
 CUI: 41511460 (or RO42126862 for EEA)
+```
 
 ## About
 
@@ -59,7 +61,9 @@ _(with images from revo.js 2023)_
 ### Core values
 
 **Technology focused**. We encourage the understanding of language, tools and patterns rather than products and services.
+
 **Inclusive and diverse**. We don't discriminate or encourage any specific technology or groups of members.
+
 **Independently managed**. We are supported and backed up by tech companies, however they do not influence our values.
 
 ### Technologies
