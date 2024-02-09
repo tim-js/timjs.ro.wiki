@@ -4,7 +4,7 @@ Content for the rewrite of the website
 - [Homepage](#homepage)
 - [Events](#events)
 - [About](#about)
-- [Get in touch](#get-in-touch)
+- [Contact](#contact)
 
 ## Homepage
 
@@ -22,15 +22,26 @@ WIP (Andrei)
 - workshops
 - revo.js conference
 
-## Get in touch
+## Contact
 
-- Adresa/Date asociatie
-- link-uri catre: meetup, youtube, discord, tweeter/X, email
-- (optional) form de trimitere email
+Here's how you can get in touch or follow our activity:
+
+- Join our [Meetup group](https://www.meetup.com/tim-js/) to get notified of our monthly meetings
+- Join our [Discord server](https://discord.gg/bFdMVarJ) to get in touch directly or ask questions
+- Follow us on [Twitter/X](https://twitter.com/timjscommunity) for updates and announcements
+- Visit our [YouTube channel](https://www.youtube.com/@timjs) for video recordings
+
+---
+
+tim.js is also a registered NGO
+
+**Asociația TIM.JS**
+Str. Evliya Celebi, nr. 2, Timișoara 300226
+CUI: 41511460 (or RO42126862 for EEA)
 
 ## About
 
-**WIP (Andrei)**
+_WIP (Andrei)_
 
 tim.js started in 2013 as a [monthly meetup](#link-to-events-meetups) and grew into a full-fledged **community**. We are also a registered NGO called [Asociatia TIM.JS](#link-to-getintouch-date-asociatie).
 
@@ -38,18 +49,18 @@ Our motivation is simple. We encourage **knowledge sharing through teaching and 
 
 ### Organizing team
 
-(with images from revo.js 2023)
+_(with images from revo.js 2023)_
 
 - Anca Spatariu
 - Lucian Pacurar
 - Adrian Faciu
 - Andrei Pfeiffer
 
-### What we value?
+### Core values
 
-**Technology focused**, encouraging the understanding of language, tools and patterns rather than products and services.
-Inclusive and diverse, as we don't discriminate or encourage any technology or groups of members.
-Independently managed, although we get support from tech companies, they don't influence our values.
+**Technology focused**. We encourage the understanding of language, tools and patterns rather than products and services.
+**Inclusive and diverse**. We don't discriminate or encourage any specific technology or groups of members.
+**Independently managed**. We are supported and backed up by tech companies, however they do not influence our values.
 
 ### Technologies
 
