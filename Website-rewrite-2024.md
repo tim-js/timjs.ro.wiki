@@ -2,8 +2,8 @@ Content for the rewrite of the website
 
 **Main Menu (Pages):**
 - [Homepage](#homepage)
-- [Events](#events)
 - [About](#about)
+- [Events](#events)
 - [Contact](#contact)
 
 ## Homepage
