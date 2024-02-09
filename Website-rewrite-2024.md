@@ -4,7 +4,7 @@ Content for the rewrite of the website
 - [Homepage](#homepage)
 - [Get in touch](#get-in-touch)
 - [History](#history)
-- [About[(#about)
+- [About](#about)
 
 ### Homepage
 
