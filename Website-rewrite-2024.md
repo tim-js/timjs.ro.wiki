@@ -1,7 +1,7 @@
 Content for the rewrite of the website
 
 ## Main Menu (Pages):
-- Homepage
+- [Homepage](#homepage)
 - Get in touch
 - History
 - About
