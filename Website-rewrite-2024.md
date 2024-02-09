@@ -2,13 +2,18 @@ Content for the rewrite of the website
 
 ## Main Menu (Pages):
 - [Homepage](#homepage)
-- Get in touch
-- History
-- About
+- [Get in touch](#get-in-touch)
+- [History](#history)
+- [About[(#about)
 
 ### Homepage
 
+TDB
+
 ### Get in touch
+
+Adresa/Date asociatie
+link-uri catre: meetup, youtube, discord, tweeter/X, email
 
 ### History
 
