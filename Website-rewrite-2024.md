@@ -16,11 +16,19 @@ Content for the rewrite of the website
 
 ## Events
 
-WIP (Andrei)
+tim.js focuses on 3 different types of events:
 
-- monthly meetups + call for presentations + ce oferim
-- workshops
-- revo.js conference
+1. monthly meetups
+2. hands-on workshops
+3. revo.js conference
+
+### Meetups
+
+We're organizing monthly meetups, free for everyone to attend.
+
+### Workshops
+
+### revo.js conference
 
 ## Contact
 
