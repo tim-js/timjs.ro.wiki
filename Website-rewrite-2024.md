@@ -72,6 +72,18 @@ We don't focus on other languages that compile to JavaScript, such as ScalaJS, C
 
 ### revo.js conference
 
+Technology focused. Community driven. JavaScript conference.
+
+- 2 full days of technical focused talks
+- single track conference
+- community driven, not-for-profit event
+- 16+ international speakers
+- around 300 participants
+- engaging After Party
+- lunch and beverages included
+
+Checkout the dedicated [revo.js website](https://revojs.ro/) and follow us on your preferred platform or subscribe to the newsletter to stay up-to-date with all the official revo.js announcements.
+
 ## Contact
 
 Here's how you can get in touch or follow our activity:
