@@ -56,7 +56,7 @@ tim.js is the perfect place to share your knowledge with the local Web and JavaS
 
 **What you get as a speaker?**
 
-@Anca ... parca tu ai lista
+@Adi ... parca tu ai lista
 
 [link](Submit your Talk)
 
