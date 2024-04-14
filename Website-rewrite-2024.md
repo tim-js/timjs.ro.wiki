@@ -136,13 +136,13 @@ tim.js started in 2013. The [first meetup](https://www.meetup.com/tim-js/events/
 
 > img first meetup
 
-The meetup was initially organized by Raul Ciotescu and Cassian Lup from Netz Incubator, which had their office within the Startup Hub, a coworking space in Timisoara City Business Centre.
+The meetup was initially organized by Raul Ciotescu and Cassian Lup from Netzinkubator, which had their office within the Startup Hub, a coworking space in Timisoara City Business Centre.
 
 #### The early years
 
 At the beginning of 2014, Andrei Pfeiffer joined the organizing team and with the help of the community members, the meetup got it's name: tim.js aka Timisoara JavaScript Group.
 
-For many years, the meetups took place within the offices of the companies that supported the event: [e-spres-oh], 3 Pillar Global, and Netz Inkubator at Starthub Hub.
+For many years, the meetups took place within the offices of the companies that supported the event: [e-spres-oh], 3 Pillar Global, and Netzinkubator at Starthub Hub.
 
 In early 2015, Lucian Pacurar joined as an organizer, as Raul Ciotescu stepped out.
 
@@ -157,9 +157,25 @@ During the years, we had a few special events that are worth mentioning:
 - [Static vs Dynamic types panel](https://www.meetup.com/tim-js/events/237547271/): in February 2017 we had a special panel with 2 prolific figures: Radu Marinescu and Radu Fericean. It was fully recorded and available [online](https://www.youtube.com/watch?v=SikO_SC9tRg).
 - [Codecamp Timisoara 2017](https://archive1.codecamp.ro/events/20171014-Timisoara/): in October 2017 tim.js organized one of the tracks of Codecamp Timisoara. Before the event, we also had a [special meetup](https://www.meetup.com/tim-js/events/243973802) in a panel format, to have an open discussion with the invited speakers.
 - [TypeScript Workshops](https://timjs.ro/typescript-fundamentals-workshop/): the latest workshop we've organized was in May 2023. It was a 2 day event, with [Tițian-Cornel Cernicova-Dragomir](https://www.linkedin.com/in/titian-cernicova-dragomir-2b37457a/), teaching the code mechanics of TypeScript, but also touching upon advanced concepts as well.
+- Lightning Talks: WIP
 
 #### Collaborations
 
+WIP: ngParty, JSHeroes, Tabara de Testare, UI/UX Timisoara Meetup
 
+#### Supporters
+
+Current: Haufe, Doctari, Opswat, Visma, VSP, rankingCoach.
+
+Past: Netzinkubator, [e-spres-oh], 3PG, Irian, WeVideo.
+
+#### Organizers changelog
+
+- 19 Jun 2013: Raul Ciotescu and Cassian Lup start the meetup
+- Early 2014: Andrei Pfeiffer joins as organizer
+- Late 2014: Andrei Pfeiffer becomes the community lead
+- Early 2015: Lucian Pacurar joins as organizer and Raul Ciotescu leaves the team
+- Mid 2021: Anca Spatariu joins as organizer and Cassian Lup steps down
+- Jan 2024: Anca Spatariu becomes the community lead and Adrian Faciu joins as organizer
 
 > NOTE: this was written in April 2024
