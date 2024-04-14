@@ -138,13 +138,9 @@ tim.js started in 2013. The [first meetup](https://www.meetup.com/tim-js/events/
 
 The meetup was initially organized by Raul Ciotescu and Cassian Lup from Netzinkubator, which had their office within the Startup Hub, a coworking space in Timisoara City Business Centre.
 
-#### The early years
-
-At the beginning of 2014, Andrei Pfeiffer joined the organizing team and with the help of the community members, the meetup got it's name: tim.js aka Timisoara JavaScript Group.
+The first few meetups, the group didn't even have a name. However, the 8th event showcases the meetup got it's name: tim.js aka Timisoara JavaScript Group.
 
 For many years, the meetups took place within the offices of the companies that supported the event: [e-spres-oh], 3 Pillar Global, and Netzinkubator at Starthub Hub.
-
-In early 2015, Lucian Pacurar joined as an organizer, as Raul Ciotescu stepped out.
 
 > imagini din cele 3 locatii
 
@@ -157,7 +153,7 @@ During the years, we had a few special events that are worth mentioning:
 - [Static vs Dynamic types panel](https://www.meetup.com/tim-js/events/237547271/): in February 2017 we had a special panel with 2 prolific figures: Radu Marinescu and Radu Fericean. It was fully recorded and available [online](https://www.youtube.com/watch?v=SikO_SC9tRg).
 - [Codecamp Timisoara 2017](https://archive1.codecamp.ro/events/20171014-Timisoara/): in October 2017 tim.js organized one of the tracks of Codecamp Timisoara. Before the event, we also had a [special meetup](https://www.meetup.com/tim-js/events/243973802) in a panel format, to have an open discussion with the invited speakers.
 - [TypeScript Workshops](https://timjs.ro/typescript-fundamentals-workshop/): the latest workshop we've organized was in May 2023. It was a 2 day event, with [Tițian-Cornel Cernicova-Dragomir](https://www.linkedin.com/in/titian-cernicova-dragomir-2b37457a/), teaching the code mechanics of TypeScript, but also touching upon advanced concepts as well.
-- Lightning Talks: WIP
+- [10 years special meetup](https://www.meetup.com/tim-js/events/293904319/): we've celebrated 10 years of activity with a unique event: 10 lightning talks, 10 minutes per talk. This meetup gathered more than 80 attendees.
 
 #### Collaborations
 
