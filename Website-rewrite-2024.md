@@ -157,7 +157,7 @@ During the years, we had a few special events that are worth mentioning:
 
 #### Collaborations
 
-WIP: ngParty, JSHeroes, Tabara de Testare, UI/UX Timisoara Meetup
+WIP: ngParty, JSHeroes, Tabara de Testare, UI/UX Timisoara Meetup, JSConfBP
 
 #### Supporters
 
