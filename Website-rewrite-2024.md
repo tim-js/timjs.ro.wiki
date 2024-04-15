@@ -140,7 +140,7 @@ The meetup was initially organized by Raul Ciotescu and Cassian Lup from Netzink
 
 The first few meetups, the group didn't even have a name. However, the 8th event showcases the meetup got it's name: tim.js aka Timisoara JavaScript Group.
 
-For many years, the meetups took place within the offices of the companies that supported the event: [e-spres-oh], 3 Pillar Global, and Netzinkubator at Starthub Hub.
+For many years, the meetups took place within the offices of the companies that supported the event: [e-spres-oh], 3 Pillar Global, and Netzinkubator at Startup Hub.
 
 > imagini din cele 3 locatii
 
