@@ -155,6 +155,11 @@ During the years, we had a few special events that are worth mentioning:
 - [TypeScript Workshops](https://timjs.ro/typescript-fundamentals-workshop/): the latest workshop we've organized was in May 2023. It was a 2 day event, with [Tițian-Cornel Cernicova-Dragomir](https://www.linkedin.com/in/titian-cernicova-dragomir-2b37457a/), teaching the code mechanics of TypeScript, but also touching upon advanced concepts as well.
 - [10 years special meetup](https://www.meetup.com/tim-js/events/293904319/): we've celebrated 10 years of activity with a unique event: 10 lightning talks, 10 minutes per talk. This meetup gathered more than 80 attendees.
 
+Others:
+
+- [Lightning Talks](https://www.meetup.com/tim-js/events/252392633/) + here: https://www.meetup.com/tim-js/events/289379558/
+- [Technical Interviews](https://www.meetup.com/tim-js/events/259669357/)
+
 #### Collaborations
 
 WIP: ngParty, JSHeroes, Tabara de Testare, UI/UX Timisoara Meetup, JSConfBP
