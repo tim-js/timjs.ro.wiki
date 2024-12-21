@@ -154,13 +154,9 @@ Once we've reached a certain numbers of active users, the Start Hub didn't suppo
 
 Thank you all on behalf of the JavaScript community.
 
-#### The status quo
-
-At the time of writing, we have several recurring supporters that cover the expenses: **Haufe**, **Doctari**, **Opswat**, and **rankingCoach**. All the meetups usually take place in the offices of one of these companies.
-
 #### Special events
 
-Our standard meetup format include 2 talks of around 30 minutes. However, during the years, we had a few outstanding events that are worth mentioning:
+Our standard meetup format include 2 talks of around 30 minutes each. However, during the years we had a few outstanding events that are worth highlighting:
 
 - JS Fundamentals workshops: in 2016 several workshops called [JavaScript Citizens](https://www.meetup.com/tim-js/events/230179755) and [JavaScript Mechanics](https://www.meetup.com/tim-js/events/233420244) were organized by Andrei Pfeiffer, with the goal of helping participants better understand the fundamentals of the ECMAScript standard and the JavaScript language.
 - [ngParty meetup](https://www.meetup.com/tim-js/events/233391521/): in September 2016 the 3 organizers of ngParty meetup (Mario Vejlupek, Viliam Elischer, and Martin Hochel) came to Timisoara all the way from Prague/CZ to share their knowledge with the local community. We have a close relationship, even today.
@@ -185,13 +181,25 @@ To support diversity, we had a lot of collaborations with many communities from 
 - **Tabara de Testare Timisoara**, a local meetup, older than tim.js, focused on testing practices, closed in 2022;
 - **UI/UX Timisoara** the local web design meetup.
 
-#### Organizers changelog
+#### Organizing team
 
-- 19 Jun 2013: Raul Ciotescu and Cassian Lup start the meetup
-- Early 2014: Andrei Pfeiffer joins as organizer
-- Late 2014: Andrei Pfeiffer becomes the community lead
-- Early 2015: Lucian Pacurar joins as organizer and Raul Ciotescu leaves the team
-- Mid 2021: Anca Spatariu joins as organizer and Cassian Lup steps down
-- Jan 2024: Anca Spatariu becomes the community lead and Adrian Faciu joins as organizer
+The organizers behind tim.js shifted many times during these 10+ years. Below is the change log of the organizing team:
+
+- 19 Jun 2013: Raul Ciotescu and Cassian Lup start the meetup;
+- Early 2014: Andrei Pfeiffer joins as organizer;
+- Late 2014: Andrei Pfeiffer becomes the community lead;
+- Early 2015: Lucian Pacurar joins as organizer and Raul Ciotescu leaves the team;
+- Mid 2021: Anca Spatariu joins as organizer and Cassian Lup steps down;
+- Jan 2024: Anca Spatariu becomes the community lead and Adrian Faciu joins as organizer.
+
+The current team of organizers consist of **Anca Spatariu**, **Lucian Pacurar**, **Adrian Faciu**, and **Andrei Pfeiffer**.
+
+#### The current state
+
+At the time of writing, we have several recurring supporters that cover the expenses for the events: **Haufe**, **Doctari**, **Opswat**, and **rankingCoach**. All the meetups usually take place in the offices of one of these companies. It's needless to say that we appreciate all the support from the local companies and we thank them their involvement in the local JavaScript community.
+
+We're always looking for speakers. Therefore, if there's a topic that excites you and it has something to do with JavaScript, please submit your talk and share it at tim.js meetups.
+
+Last, but not least, we'd like to give a special shoutout to all our members, old and new, beginners and experts. Thank you for joining us for such a long time. Thank you for bringing your friends. Thank you for sharing your knowledge as speakers. Thank you for supporting the JavaScript community and for being a part of it. Don't forget that you're the reason we've endured for so long.
 
 > NOTE: this was written in April 2024
