@@ -148,6 +148,16 @@ https://secure.meetupstatic.com/photos/event/8/9/a/7/highres_435635239.webp
 https://secure.meetupstatic.com/photos/event/a/f/4/c/highres_460424876.webp
 https://secure.meetupstatic.com/photos/event/7/2/0/8/highres_447929192.webp
 
+#### Past supporters
+
+Once we've reached a certain numbers of active users, the Start Hub didn't support us anymore, considering that we're mature enough to get support from elsewhere and leave the space for others meetups and events to be born. Therefore, over the years we got support from many local companies which sponsored one or more tim.js events: **Irian**, **WeVideo**, **Visma**, **VSP**, **Ness**.
+
+Thank you all on behalf of the JavaScript community.
+
+#### The status quo
+
+At the time of writing, we have several recurring supporters that cover the expenses: **Haufe**, **Doctari**, **Opswat**, and **rankingCoach**. All the meetups usually take place in the offices of one of these companies.
+
 #### Special events
 
 Our standard meetup format include 2 talks of around 30 minutes. However, during the years, we had a few outstanding events that are worth mentioning:
@@ -161,17 +171,19 @@ Our standard meetup format include 2 talks of around 30 minutes. However, during
 - [TypeScript Workshops](https://timjs.ro/typescript-fundamentals-workshop/): the latest workshop we've organized was in May 2023. It was a 2 day event, with [Tițian-Cornel Cernicova-Dragomir](https://www.linkedin.com/in/titian-cernicova-dragomir-2b37457a/), teaching the code mechanics of TypeScript, but also touching upon advanced concepts as well.
 - [10 years celebration](https://www.meetup.com/tim-js/events/293904319/): we've celebrated 10 years of activity with a unique event: 10 lightning talks, 10 minutes per talk. This meetup gathered more than 80 attendees.
 
+#### Networking events
+
+In August and December tim.js meetups don't include the regular technical talks. Instead, we meet in various bars or pubs for casual gatherings outside the scope of JavaScript. This is a great opportunity to connect deeper with community members, get to know each other, and discuss anything (un)related to JavaScript.
+
 #### Collaborations
 
-To support diversity, we ...
+To support diversity, we had a lot of collaborations with many communities from and outside Timisoara. Some of these communities include:
 
-WIP: ngParty, JSConfBP, JSHeroes, Tabara de Testare, UI/UX Timisoara Meetup, 
-
-#### Supporters
-
-Current: Haufe, Doctari, Opswat, rankingCoach.
-
-Past: Netzinkubator, [e-spres-oh], 3PG, Irian, WeVideo, Visma, VSP.
+- **ngParty**, the largest JavaScript meetup in Prague/CZ, which closed in 2021;
+- **JSConfBP**, a JavaScript conference from Budapest, which is the place where we connected with the ngParty organizers;
+- **JSHeroes**, the JavaScript community from Cluj, which organize a monthly meetup and a conference with the same name;
+- **Tabara de Testare Timisoara**, a local meetup, older than tim.js, focused on testing practices, closed in 2022;
+- **UI/UX Timisoara** the local web design meetup.
 
 #### Organizers changelog
 
