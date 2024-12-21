@@ -132,43 +132,46 @@ _(with images from revo.js 2023)_
 
 #### The beginnings
 
-tim.js started in 2013. The [first meetup](https://www.meetup.com/tim-js/events/123239412/) took place on the **19th of June, 2013**, with more than 30 attendees.
+tim.js started in 2013. The first meetup, called [First Meetup](https://www.meetup.com/tim-js/events/123239412/), took place on the **19th of June, 2013**, with more than 30 attendees. The event took place on a Wednesday at 18:30. To this day, all the following meetups, with very few exceptions, took place on Wednesdays at 18:30.
 
-> img first meetup
+> img first meetup: https://secure.meetupstatic.com/photos/event/7/1/e/a/highres_249929162.webp
 
-The meetup was initially organized by Raul Ciotescu and Cassian Lup from Netzinkubator, which had their office within the Startup Hub, a coworking space in Timisoara City Business Centre.
+The meetup was initially organized by **Raul Ciotescu** and **Cassian Lup** from Netzinkubator, which had their office within the [Startup Hub](https://www.facebook.com/700StartupHub/), a coworking space in Timisoara City Business Centre.
 
-The first few meetups, the group didn't even have a name. However, the 8th event showcases the meetup got it's name: tim.js aka Timisoara JavaScript Group.
+During the first few meetups, the group didn't even have an actual name. However, the 8th event showcases the meetup got it's name: **tim.js** aka **Timisoara JavaScript Group**. This name was chosen after a vote of the community from a few other choices.
 
-For many years, the meetups took place within the offices of the companies that supported the event: [e-spres-oh], 3 Pillar Global, and Netzinkubator at Startup Hub.
+For many years, the meetups took place within the offices of the companies that supported the event: **[e-spres-oh]**, **3 Pillar Global**, and **Netzinkubator** at Startup Hub.
 
 > imagini din cele 3 locatii
 
+https://secure.meetupstatic.com/photos/event/8/9/a/7/highres_435635239.webp
+https://secure.meetupstatic.com/photos/event/a/f/4/c/highres_460424876.webp
+https://secure.meetupstatic.com/photos/event/7/2/0/8/highres_447929192.webp
+
 #### Special events
 
-During the years, we had a few special events that are worth mentioning:
+Our standard meetup format include 2 talks of around 30 minutes. However, during the years, we had a few outstanding events that are worth mentioning:
 
-- JS Fundamentals Workshops: in 2016 a series of 3 workshops took place, with the goal of helping participants better understand the fundamentals of the ECMAScript standard and the JavaScript language.
-- [ngParty meetup](https://www.meetup.com/tim-js/events/233391521/): in September 2016 the 3 organizers of ngParty meetup (Mario Vejlupek, Viliam Elischer, and Martin Hochel) came to Timisoara all the way from Prague/CZ. We have a close relationship, even today.
-- [Static vs Dynamic types panel](https://www.meetup.com/tim-js/events/237547271/): in February 2017 we had a special panel with 2 prolific figures: Radu Marinescu and Radu Fericean. It was fully recorded and available [online](https://www.youtube.com/watch?v=SikO_SC9tRg).
+- JS Fundamentals workshops: in 2016 several workshops called (JavaScript Citizens)[https://www.meetup.com/tim-js/events/230179755] and (JavaScript Mechanics)[https://www.meetup.com/tim-js/events/233420244] were organized by Andrei Pfeiffer, with the goal of helping participants better understand the fundamentals of the ECMAScript standard and the JavaScript language.
+- [ngParty meetup](https://www.meetup.com/tim-js/events/233391521/): in September 2016 the 3 organizers of ngParty meetup (Mario Vejlupek, Viliam Elischer, and Martin Hochel) came to Timisoara all the way from Prague/CZ to share their knowledge with the local community. We have a close relationship, even today.
+- [Static vs Dynamic types panel](https://www.meetup.com/tim-js/events/237547271/): in February 2017 we had a special panel with 2 prolific local figures: Radu Marinescu and Radu Fericean. It was fully recorded and available [online](https://www.youtube.com/watch?v=SikO_SC9tRg).
 - [Codecamp Timisoara 2017](https://archive1.codecamp.ro/events/20171014-Timisoara/): in October 2017 tim.js organized one of the tracks of Codecamp Timisoara. Before the event, we also had a [special meetup](https://www.meetup.com/tim-js/events/243973802) in a panel format, to have an open discussion with the invited speakers.
+- Lightning Talks: to spice things up, some meetups such as (51)[https://www.meetup.com/tim-js/events/252392633/] and (74)[https://www.meetup.com/tim-js/events/289379558/] included 6 short 10-minutes talks.
+- [Technical Interviews open discussion](https://www.meetup.com/tim-js/events/259669357/): once in a while we also had open discussions. One notable one was the collaboration with local recruiters and HR managers, to debate technical interviews.
 - [TypeScript Workshops](https://timjs.ro/typescript-fundamentals-workshop/): the latest workshop we've organized was in May 2023. It was a 2 day event, with [Tițian-Cornel Cernicova-Dragomir](https://www.linkedin.com/in/titian-cernicova-dragomir-2b37457a/), teaching the code mechanics of TypeScript, but also touching upon advanced concepts as well.
-- [10 years special meetup](https://www.meetup.com/tim-js/events/293904319/): we've celebrated 10 years of activity with a unique event: 10 lightning talks, 10 minutes per talk. This meetup gathered more than 80 attendees.
-
-Others:
-
-- [Lightning Talks](https://www.meetup.com/tim-js/events/252392633/) + here: https://www.meetup.com/tim-js/events/289379558/
-- [Technical Interviews](https://www.meetup.com/tim-js/events/259669357/)
+- [10 years celebration](https://www.meetup.com/tim-js/events/293904319/): we've celebrated 10 years of activity with a unique event: 10 lightning talks, 10 minutes per talk. This meetup gathered more than 80 attendees.
 
 #### Collaborations
 
-WIP: ngParty, JSHeroes, Tabara de Testare, UI/UX Timisoara Meetup, JSConfBP
+To support diversity, we ...
+
+WIP: ngParty, JSConfBP, JSHeroes, Tabara de Testare, UI/UX Timisoara Meetup, 
 
 #### Supporters
 
-Current: Haufe, Doctari, Opswat, Visma, VSP, rankingCoach.
+Current: Haufe, Doctari, Opswat, rankingCoach.
 
-Past: Netzinkubator, [e-spres-oh], 3PG, Irian, WeVideo.
+Past: Netzinkubator, [e-spres-oh], 3PG, Irian, WeVideo, Visma, VSP.
 
 #### Organizers changelog
 
